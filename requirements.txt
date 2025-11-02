@@ -1,0 +1,30 @@
+# Core
+numpy>=1.26,<3
+pandas>=2.2,<3
+scikit-learn>=1.5,<2
+numba>=0.60
+
+# Gradient boosting / árboles
+xgboost>=2.0
+
+# Visualización
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+waterfallcharts  # Para import waterfall_chart
+adjustText       # Para from adjustText import adjust_text
+
+# Stats / ACF-PACF
+statsmodels>=0.14
+
+# Fechas y Festivos
+python-dateutil  # Para from dateutil.relativedelta
+holidays         # Para from holidays.countries...
+
+# Parquet
+pyarrow>=15
+# fastparquet>=2024.2.0
+
+# Utilidades
+ipykernel>=6.29
+jupyterlab>=4.2

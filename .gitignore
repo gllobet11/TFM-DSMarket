@@ -1,0 +1,54 @@
+# ----------------------------------------------------------------
+# 1. Python y Entornos Virtuales
+# ----------------------------------------------------------------
+# Ignora los entornos virtuales.
+.venv/
+venv/
+env/
+.env
+
+# Ignora la caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ----------------------------------------------------------------
+# 2. Jupyter Notebooks
+# ----------------------------------------------------------------
+# Ignora los checkpoints automáticos
+.ipynb_checkpoints/
+
+# Ignorar la carpeta de imágenes del notebook
+Notebooks/Time_Series_model_clean_files/
+
+# Un patrón más general para CUALQUIER notebook que genere esta carpeta
+*_files/
+
+# ----------------------------------------------------------------
+# 3. Datos 
+# ----------------------------------------------------------------
+# Ignorar archivos de datos crudos y procesados
+Python/data/*.parquet
+Notebooks/df_final.csv
+Python/Notebooks/resultado.csv
+Python/data/df_calendar.csv
+Python/data/clustering_productos.csv
+Python/data/item_sales.csv
+Python/data/item_prices.csv
+Python/data/df_clustering_productos.csv
+Python/Notebooks/Time_Series_model_clean_files
+
+# ----------------------------------------------------------------
+# 4. Documentación y Archivos del SO/IDE
+# ----------------------------------------------------------------
+# Ignora archivos temporales de macOS y Windows
+.DS_Store
+Thumbs.db
+
+# Ignora la configuración local del editor de código
+.vscode/
+.idea/
+
+# Si exportas tus PDFs a un formato temporal o borrador
+Docs/*_borrador.pdf
